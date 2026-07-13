@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+
+# Local thesis/customer inputs and generated outputs
+private_inputs/
+local_runs/
+local_runs_day*/
+output/
+01_客户输入/
+02_交付结果/
+03_运行输出/
+00_项目入口.md
+00_项目入口/
+04_开发文档/
+05_任务记录/
+06_历史归档/
+07_常用命令/
+
+# Local task/order artifacts
+metadata.json
+payment_events.json
+deletion_log.jsonl
+task_events.jsonl
+run.log
+*.log
+
+# Documents and generated delivery artifacts
+*.doc
+*.docx
+*.pdf
+*.xlsx
+*.xls
+*.pptx
+*.zip
+
+# Secrets and local config
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+*.jks
+cookies.txt
+
+# Codex/local workspace metadata
+.codex/
+.agents/

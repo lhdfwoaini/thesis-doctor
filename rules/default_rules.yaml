@@ -1,0 +1,101 @@
+# 默认规则配置：Day 1 骨架版
+project:
+  name: thesis-doctor
+  locale: zh-CN
+
+scoring:
+  base_score: 100
+  error_penalty: 8
+  warning_penalty: 3
+  info_penalty: 1
+  min_score: 0
+
+outputs:
+  report_md: report.md
+  report_html: report.html
+  issues_xlsx: issues.xlsx
+  summary_json: summary.json
+
+privacy:
+  max_snippet_chars: 60
+  keep_source_text_in_report: false
+  overwrite_original_docx: false
+
+enabled_checks:
+  docx_parse_warning: true
+  empty_paragraph_too_many: true
+  reference_section_missing: true
+  figure_caption_not_found: true
+  table_caption_not_found: true
+  heading_level_jump: true
+  heading_number_duplicate: true
+  heading_number_order_suspect: true
+  heading_too_long: true
+  heading_missing: true
+  abstract_missing: true
+  keywords_missing: true
+  keywords_before_abstract: true
+  abstract_keywords_too_far: true
+  figure_caption_duplicate: true
+  figure_caption_order_suspect: true
+  figure_caption_sequence_gap: true
+  figure_caption_style_suspect: true
+  table_caption_duplicate: true
+  table_caption_order_suspect: true
+  table_caption_sequence_gap: true
+  table_without_caption: true
+  table_caption_style_suspect: true
+  reference_section_order_suspect: true
+  reference_section_too_early: true
+  reference_item_not_found: true
+  reference_number_duplicate: true
+  reference_number_sequence_gap: true
+  reference_number_order_suspect: true
+  reference_number_start_suspect: true
+  citation_not_found: true
+  citation_without_reference_item: true
+  citation_number_out_of_range: true
+  reference_item_uncited: true
+  figure_reference_without_caption: true
+  figure_caption_unreferenced: true
+  table_reference_without_caption: true
+  table_caption_unreferenced: true
+  formatting: false
+
+thresholds:
+  empty_paragraph_count: 5
+  heading_too_long_chars: 80
+  caption_too_long_chars: 80
+  abstract_keywords_max_non_empty_gap: 8
+
+references:
+  heading_names:
+    - 参考文献
+    - References
+  item_number_patterns:
+    - "[1]"
+    - "1."
+    - "1、"
+  check_duplicate_numbers: true
+  check_sequence_gap: true
+  check_order: true
+  check_start_from_one: true
+
+citations:
+  supported_patterns:
+    - "[1]"
+    - "[1,2]"
+    - "[1-3]"
+  check_missing_reference_item: true
+  check_uncited_reference_item: true
+  body_scope: before_reference_section
+
+cross_references:
+  figure_reference_patterns:
+    - 图1-1
+    - Fig. 1-1
+    - Figure 1-1
+  table_reference_patterns:
+    - 表1-1
+    - Table 1-1
+  ignore_caption_paragraphs_when_counting_body_references: true
